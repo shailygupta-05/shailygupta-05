@@ -21,7 +21,7 @@ I am a Data Analyst with hands-on experience in data cleaning, validation, recon
 | Tableau | Data Visualization, Calculated Fields, Interactive Dashboards |
 | Python | Pandas, NumPy, Matplotlib |
 
-## Featured Projects
+
 
 ## Featured Projects
 
@@ -35,6 +35,7 @@ I am a Data Analyst with hands-on experience in data cleaning, validation, recon
 | [Online Bookstore Database Analysis](https://github.com/shailygupta-05/sql_database_design_and_query_analysis) | SQL |
 | [Netflix Content Analysis](https://github.com/shailygupta-05/netflix-content-analysis-tableau) | Tableau |
 | [Diwali Sales Analysis](https://github.com/shailygupta-05/diwali-sales-analysis-python) | Python, Pandas, NumPy, Matplotlib, Seaborn |
+
 ## Certifications
 
 - Data Analyst Programme Certification — ExcelR
